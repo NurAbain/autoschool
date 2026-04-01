@@ -1,0 +1,16 @@
+# Go
+backend/autoschool
+*.exe
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
